@@ -1,0 +1,8 @@
+{
+  "name": "nim-cors-proxy",
+  "version": "1.0.0",
+  "main": "nim_proxy.js",
+  "scripts": {
+    "start": "node nim_proxy.js"
+  }
+}   

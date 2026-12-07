@@ -1,7 +1,0 @@
-{
-  "name": "nim-cors-proxy",
-  "version": "1.0.0",
-  "scripts": {
-    "start": "curl -s https://raw.githubusercontent.com/breakingcircuits1337/nim-cors-proxy/main/nim_proxy.js -o main.js && node main.js"
-  }
-}   
